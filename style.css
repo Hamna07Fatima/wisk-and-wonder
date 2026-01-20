@@ -1,0 +1,124 @@
+/* 1. MAIN THEME */
+body {
+    background-color: #FFFDF5; 
+    color: #4B2C20;           
+    font-family: 'Montserrat', sans-serif; 
+    margin: 0;                
+    text-align: center;       
+}
+
+/* 2. NAVIGATION */
+nav {
+    background-color: #5D4037;
+    padding: 15px; 
+}
+
+nav a {
+    color: #FDF5E6;           
+    text-decoration: none;   
+    margin: 0 20px;           
+    font-weight: bold;
+}
+
+/* 3. TITLES AND TEXT */
+h1 {
+    color: #3E2723;
+    font-size: 50px;
+    margin-bottom: 10px;
+}
+
+h2 {
+    color: #8D6E63;
+    margin-top: 0;
+}
+
+p {
+    font-size: 1.1rem;
+    color: #5D4037;
+    margin-bottom: 20px;
+}
+
+.text-side h2 {
+    font-size: 2.5rem;      /* Larger, elegant heading */
+    margin-bottom: 25px;
+}
+
+.text-side p {
+    font-size: 1.2rem;      /* Slightly larger for readability */
+    line-height: 1.8;       /* Adds space between lines of text */
+}
+
+/* 4. FLEXBOX LAYOUT (SIDE-BY-SIDE) */
+.row {
+    display: flex;
+    align-items: center;    /* Keeps text and image perfectly leveled */
+    justify-content: center;
+    gap: 80px; 
+    margin: 60px auto;
+    max-width: 1200px;
+    padding: 0 40px;        /* Adds space on the sides of the screen */
+}
+.text-side {
+    flex: 1;                /* Takes up 50% of the row */
+    text-align: left;       /* Aligns text left for a professional look */
+    padding-right: 20px;
+}
+
+.image-side {
+    flex: 1;                /* Takes up 50% of the row */
+    display: flex;
+    justify-content: center;
+}
+
+
+
+/* 5. IMAGE STYLING */
+img {
+    width: 100%;
+    max-width: 550px;       /* Keeps image size consistent */
+    height: 500px;          /* Increased height to match longer text */
+    object-fit: cover;      /* Crops the image to fill the 500px height */
+    border-radius: 20px;
+    border: 8px solid #EEDCC6;
+    box-shadow: 0 15px 30px rgba(0,0,0,0.1);
+}
+
+/* 6. FORM BOX DESIGN */
+form {
+    background-color: white;
+    width: 420px;          /* Balanced width */
+    padding: 50px;         /* Room for text to breathe */
+    border-radius: 20px;
+    box-shadow: 0 15px 35px rgba(0,0,0,0.07);
+    text-align: left;  
+}
+
+/* 7. INPUT FIELDS */
+label {
+    font-weight: bold;
+    display: block;
+    margin-bottom: 5px;
+}
+
+input, select, textarea {
+    width: 100%;
+    padding: 12px;         /* More space inside the boxes */
+    margin-bottom: 20px;   /* Space between different fields */
+    border: 1px solid #D7CCC8;
+    border-radius: 8px;
+    font-family: inherit;
+    box-sizing: border-box; /* Fixes alignment of boxes */
+}
+
+/* 8. BUTTONS */
+button {
+    background-color: #5D4037; 
+    color: white;             
+    padding: 12px 25px;       
+    border: none;              
+    border-radius: 8px;
+    cursor: pointer;
+    width: 100%;           /* Full width button */
+    font-weight: bold;
+    font-size: 1rem;
+}
